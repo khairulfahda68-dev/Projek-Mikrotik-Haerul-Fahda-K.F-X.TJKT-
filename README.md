@@ -2,6 +2,10 @@
 
 > Projek Kelas 10 — Implementasi jalur cadangan otomatis (*recursive failover*) dan pembagian bandwidth download merata menggunakan **PCQ (Per Connection Queue)** serta **Queue Tree** pada MikroTik RouterOS v7.22.
 
+## 👤 Identitas Pembuat
+* **Nama:** [Haerul Fahda K.F ]
+* **Kelas:** [X.TJKT]
+
 ## 📋 Informasi Projek
 * **Mata Pelajaran / Jenjang:** Projek Kelas 10
 * **Perangkat:** MikroTik RB941-2nD (RouterOS v7.22)
@@ -60,9 +64,3 @@ Pada jaringan dengan banyak klien, koneksi internet dapat terganggu apabila jalu
 * **Catatan Konfigurasi:** Pada konfigurasi saat ini, `dhcp-server` (`dhcp1`) pada `ether3` masih berstatus `disabled=yes` dan `ether1` memiliki `dhcp-client` sekaligus IP statis `192.168.10.2/24`—sesuaikan kembali saat uji coba lapangan jika diperlukan.
 
 ---
-
-## 👤 Identitas Pembuat
-* **Nama:** [Isi Nama Kamu]
-* **Kelas:** [Isi Kelas Kamu — Kelas 10]
-* **Nomor Absen:** [Isi Nomor Absen]
-# Projek-Mikrotik-Haerul-Fahda-K.F-X.TJKT-
