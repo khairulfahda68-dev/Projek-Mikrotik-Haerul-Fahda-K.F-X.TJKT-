@@ -1,4 +1,4 @@
-# Failover Dual WAN & Manajemen Bandwidth PCQ pada MikroTik RB941-2nD
+# Failover Dual WAN & Manajemen Bandwidth PCQ
 
 > Projek Kelas 10 — Implementasi jalur cadangan otomatis (*recursive failover*) dan pembagian bandwidth download merata menggunakan **PCQ (Per Connection Queue)** serta **Queue Tree** pada MikroTik RouterOS v7.22.
 
