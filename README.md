@@ -12,6 +12,8 @@
 * **Fitur Utama:** Recursive Failover Dual WAN + Firewall Mangle + Queue Tree (PCQ)
 * **Tenggat Waktu Pengumpulan:** 25/12/2026
 
+![Screenshot_20261223-231100.jpg](https://github.com/user-attachments/assets/38f32297-0d73-4496-bdf7-72d476dd4753)
+
 ## 🎯 Latar Belakang & Tujuan
 Pada jaringan dengan banyak klien, koneksi internet dapat terganggu apabila jalur utama mengalami putus sambung serta bandwidth terpakai tidak merata saat unduhan besar berlangsung. Projek ini bertujuan untuk:
 1. Menyediakan **jalur cadangan otomatis (failover)** antara WAN utama (`ether1`) dan WAN backup (`ether2`) menggunakan pemantauan target IP (`8.8.4.4`).
