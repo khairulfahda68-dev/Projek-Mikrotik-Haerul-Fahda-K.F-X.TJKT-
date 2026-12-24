@@ -14,6 +14,8 @@
 
 ---
 
+![Topologi Jaringan](topologi.png)
+
 ## 🎯 Latar Belakang & Tujuan
 Pada jaringan dengan banyak klien, koneksi internet dapat terganggu apabila jalur utama mengalami putus sambung serta bandwidth terpakai tidak merata saat unduhan besar berlangsung. Projek ini bertujuan untuk:
 1. Menyediakan **jalur cadangan otomatis (failover)** antara WAN utama (`ether1`) dan WAN backup (`ether2`) menggunakan pemantauan target IP (`8.8.4.4`).
