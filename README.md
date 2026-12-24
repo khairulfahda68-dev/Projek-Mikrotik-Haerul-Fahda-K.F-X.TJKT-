@@ -12,6 +12,7 @@
 * **Fitur Utama:** Recursive Failover Dual WAN + Firewall Mangle + Queue Tree (PCQ)
 * **Tenggat Waktu Pengumpulan:** 25/12/2026
 
+Topologi Failover Duel WAN & Manajemen Bandwidth PCQ
 ![Screenshot_20261223-231100.jpg](https://github.com/user-attachments/assets/38f32297-0d73-4496-bdf7-72d476dd4753)
 
 ## 🎯 Latar Belakang & Tujuan
